@@ -1,0 +1,59 @@
+﻿<Window x:Class="FacebookDashboard.Dashboard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Dashboard" Height="600" Width="1000">
+
+    <Grid>
+
+        <!-- ROWS -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- TOP BAR -->
+        <StackPanel Orientation="Horizontal" Background="#E4E6EB">
+            <TextBox Width="200" Margin="10" Text="Search"/>
+            <Button Content="Home" Margin="10"/>
+            <Button Content="Friends" Margin="10"/>
+            <Button Content="Reels" Margin="10"/>
+            <Button Content="Profile" Margin="10"/>
+            <Button Content="Logout" Margin="10" Click="Logout_Click"/>
+        </StackPanel>
+
+        <!-- MAIN AREA -->
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="200"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- LEFT MENU -->
+            <StackPanel Background="#F0F2F5">
+                <Button Content="Profile" Margin="5"/>
+                <Button Content="Friends" Margin="5"/>
+                <Button Content="Groups" Margin="5"/>
+                <Button Content="Marketplace" Margin="5"/>
+            </StackPanel>
+
+            <!-- CENTER FEED -->
+            <ScrollViewer Grid.Column="1">
+                <StackPanel>
+                    <Image Source="/Images/peacock-feather-wallpaper-hd-wallpaper-photo.jpeg" Height="200" Margin="10"/>
+                    <Image Source="/Images/photo-masthead-375-BoK_p8LG.webp" Height="200" Margin="10"/>
+                    <Image Source="/Images/please-2697951_1280.jpg" Height="200" Margin="10"/>
+                </StackPanel>
+           </ScrollViewer>
+
+            <!-- RIGHT PANEL -->
+            <StackPanel Grid.Column="2" Background="#F0F2F5">
+                <TextBlock Text="Contacts" Margin="10" FontWeight="Bold"/>
+                <TextBlock Text="John"/>
+                <TextBlock Text="Alex"/>
+                <TextBlock Text="Sam"/>
+            </StackPanel>
+
+        </Grid>
+    </Grid>
+</Window>
